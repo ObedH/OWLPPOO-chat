@@ -1,1 +1,1 @@
-Hi Russlan this is Obed
+Use this document as a chat, and send commit messages. You don't have to make any changes to the doc, just add a commit message.
